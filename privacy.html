@@ -8,7 +8,7 @@
 <p><em>Last updated: 15 December 2026</em></p>
 <p>ProvenTrue Uploader is a private tool that uploads videos to the ProvenTrue YouTube channel on behalf of its owner. It is not available to the public.</p>
 <h2>Who this policy covers</h2>
-<p>This policy describes how ProvenTrue Uploader ("the app") accesses, uses, stores and shares Google user data. The app has a single user: the owner of the ProvenTrue YouTube channel.</p>
+<p>This policy describes how ProvenTrue Uploader ("the app") accesses, uses, stores and shares Google and TikTok user data. The app has a single user: the owner of the ProvenTrue YouTube channel and ProvenTrue TikTok account.</p>
 <h2>Google user data the app accesses</h2>
 <p>When the channel owner signs in with Google and grants permission, the app requests these YouTube Data API scopes:</p>
 <ul>
@@ -16,12 +16,20 @@
 <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: to set titles, descriptions, tags, thumbnails and captions on the owner's own videos.</li>
 </ul>
 <p>The app receives an OAuth access token and refresh token, reads the signed-in channel's ID and name once to confirm the right channel was chosen, and reads the IDs of videos it uploads to confirm each upload succeeded. It does not read the user's email, contacts, Gmail, Drive, viewing history, subscribers or any other personal information.</p>
+<h2>TikTok user data the app accesses</h2>
+<p>When the account owner signs in with TikTok (Login Kit) and grants permission, the app requests these scopes:</p>
+<ul>
+<li><code>user.info.basic</code>: to read the account's open ID and display name once, to confirm the right account was chosen.</li>
+<li><code>video.upload</code>: to send the owner's own videos to their TikTok inbox as drafts.</li>
+<li><code>video.publish</code>: to post the owner's own videos, with their caption and settings, to the owner's account.</li>
+</ul>
+<p>The app does not read followers, messages, comments, viewing history or any other TikTok data. TikTok tokens are stored and protected in the same way as Google tokens below, and are sent only to TikTok. Access can be revoked in the TikTok app under Settings and privacy &gt; Security &gt; Manage app permissions.</p>
 <h2>How the data is used</h2>
-<p>The data is used only to publish the channel owner's own videos and their metadata on YouTube at the owner's request. It is not used for advertising, analytics, profiling, or training any machine-learning or AI model.</p>
+<p>The data is used only to publish the owner's own videos and their metadata on YouTube and TikTok at the owner's request. It is not used for advertising, analytics, profiling, or training any machine-learning or AI model.</p>
 <h2>Storage and retention</h2>
-<p>The OAuth tokens are stored in a local configuration file on the channel owner's own computer, readable only by that user account. They are not uploaded to any server. Video files and metadata are sent only to Google's YouTube servers. The tokens are kept until the owner revokes access or deletes the file; no other data is retained.</p>
+<p>The OAuth tokens are stored in a local configuration file on the channel owner's own computer, readable only by that user account. They are not uploaded to any server. Video files and metadata are sent only to YouTube's and TikTok's servers. The tokens are kept until the owner revokes access or deletes the file; no other data is retained.</p>
 <h2>Sharing and disclosure</h2>
-<p>Google user data is not sold, rented, shared, transferred or disclosed to any third party. It goes only to Google, as required to call the YouTube Data API.</p>
+<p>Google user data is not sold, rented, shared, transferred or disclosed to any third party. Google data goes only to Google, as required to call the YouTube Data API, and TikTok data goes only to TikTok, as required to call the TikTok Content Posting API.</p>
 <h2>Limited Use</h2>
 <p>ProvenTrue Uploader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Revoking access and deleting data</h2>
