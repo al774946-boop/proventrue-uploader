@@ -12,13 +12,13 @@
 <p>When the channel owner signs in with Google and grants permission, the app requests these YouTube Data API scopes:</p>
 <ul>
 <li><code>https://www.googleapis.com/auth/youtube.upload</code>: to upload videos to the owner's channel.</li>
-<li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: to set titles, descriptions, tags, thumbnails, captions and playlists on the owner's own videos.</li>
+<li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: to set titles, descriptions, tags, thumbnails and captions on the owner's own videos.</li>
 </ul>
-<p>The app receives an OAuth access token and refresh token, and it reads the IDs and metadata of videos it uploads to confirm each upload succeeded. It does not read the user's email, contacts, Gmail, Drive, viewing history, subscribers or any other personal information.</p>
+<p>The app receives an OAuth access token and refresh token, reads the signed-in channel's ID and name once to confirm the right channel was chosen, and reads the IDs of videos it uploads to confirm each upload succeeded. It does not read the user's email, contacts, Gmail, Drive, viewing history, subscribers or any other personal information.</p>
 <h2>How the data is used</h2>
 <p>The data is used only to publish the channel owner's own videos and their metadata on YouTube at the owner's request. It is not used for advertising, analytics, profiling, or training any machine-learning or AI model.</p>
 <h2>Storage and retention</h2>
-<p>The OAuth tokens are stored in a local file on the channel owner's own computer, readable only by that user account. They are not uploaded to any server. Video files and metadata are sent only to Google's YouTube servers. The tokens are kept until the owner revokes access or deletes the file; no other data is retained.</p>
+<p>The OAuth tokens are stored in a local configuration file on the channel owner's own computer, readable only by that user account. They are not uploaded to any server. Video files and metadata are sent only to Google's YouTube servers. The tokens are kept until the owner revokes access or deletes the file; no other data is retained.</p>
 <h2>Sharing and disclosure</h2>
 <p>Google user data is not sold, rented, shared, transferred or disclosed to any third party. It goes only to Google, as required to call the YouTube Data API.</p>
 <h2>Limited Use</h2>
