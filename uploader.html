@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Proven True Uploader</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Proven True: documentary films about conspiracies the official record proved true. Every claim sourced.">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html"><img src="img/logo-512.png" alt="Proven True logo">PROVEN TRUE</a>
+<nav><a href="index.html">Home</a><a href="episodes.html">Episodes</a><a href="uploader.html" class="on">Uploader app</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<main>
+<section class="hero"><img src="img/logo-512.png" alt="Proven True Uploader icon">
+<div><h1>Proven True Uploader</h1><p class="lead">The in-house publishing tool the Proven True team uses to post its own finished episodes to its own YouTube channel and TikTok account.</p></div></section>
+<h2>What it does</h2>
+<ul><li><b>YouTube</b> (YouTube Data API): uploads each finished episode with its title, description and tags, sets the custom thumbnail and adds English captions.</li>
+<li><b>TikTok</b> (Content Posting API): sends each finished vertical video to the Proven True TikTok account, where the owner adds the caption and publishes it in the TikTok app.</li></ul>
+<h2>How it works</h2>
+<ol class="steps"><li>The owner signs in once with TikTok (Login Kit) and grants <code>user.info.basic</code> and <code>video.upload</code>.</li>
+<li>After an episode is finished and reviewed, the owner runs the tool for that one video.</li>
+<li>The video is sent to the owner's TikTok inbox as a draft; nothing is published automatically.</li>
+<li>The owner opens TikTok, checks the draft, writes the caption and posts it.</li></ol>
+<h2>Who can use it</h2>
+<p>The tool is used only by the owner of the Proven True accounts to post Proven True's own videos. It is not offered to the public, does not post for other users and does not collect data from viewers.</p>
+<h2>Data</h2>
+<p>The tool stores only the access tokens needed to upload, on the owner's own computer. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+</main>
+<footer><div class="bar"><img src="developed-with-youtube.png" alt="Developed with YouTube">
+<p>Proven True Uploader uses YouTube API Services and the TikTok Content Posting API. <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+<p>© 2026 Proven True</p></div></footer>
+</body></html>
